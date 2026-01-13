@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/2.css">
+</head>
+<body>
+<header>
+  <div class="logo">MILANDI</div>
+  <nav>
+    <a href="/a.html">Главная</a>
+    <a href="">О нас</a>
+    <a href="/b.html">Категории</a>
+    <a href="">Сотрудничество</a>
+  </nav>
+  <div class="header-right">
+    <a class="login" href="#">Войти</a>
+    <a class="btn-header" href="/reg.html">Зарегистрироваться</a>
+<a href="/c.html"><img class="cart" src="/ic_cart.png" alt="cart"></a>  
+</div>
+</header>
+      <h1 style="display: flex; justify-content: center; padding: 20px;">О нас</h1>
+
+<div class="container">
+    <div class="left">
+      <div class="tes">«Потрясающий опыт, мне это нравится много. Спасибо команде.»</div>
+      <div class="des">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Consequat leo, in sit tellus fermentum donec quisque diam molestie. Enim purus ullamcorper ultricies nisi. Eu sit laoreet egestas nascetur lacinia donec nunc viverra. Eu nullam cras eget egestas dui id platea magna. Massa lorem ultrices mauris tellus, mattis eu leo bibendum lobortis.
+      </div>
+    </div>
+    <div class="right">
+      <img src="/Photo.png" alt="Clothing store interior">
+    </div>
+  </div>
+<section class="section">
+  <h2>Наши преимущества</h2>
+  <div class="advantages">
+    <div>
+    <img src="/ic_stars.png" alt=""><h3>Лучший сервис</h3></div>
+    <div>
+    <img src="/ic_truck.png" alt=""><h3>Экспресс доставка</h3></div>
+    <div>
+    <img src="/ic_like.png" alt=""> <h3>Лучшее качество в стране</h3></div>
+  </div>
+</section>
+<div class="download-banner">
+  <img src="/iPhone 12 Pro mockup 1.png">
+  <div class="download-text">
+    <h2>Скачай приложение и получай призы каждый день</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+    <div class="download-links">
+      <img src="/available-on-the-app-store-1 1.png">
+      <img src="/google-play-download-android-app 1.png">
+    </div>
+  </div>
+</div>
+
+<section class="map-section">
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d5663.955093406859!2d69.24765220836078!3d41.20580078616087!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1suz!2s!4v1767719844729!5m2!1suz!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>
+
+  <div class="map-text">
+    <h2>Работаем по всему миру.</h2>
+    <div class="locations">
+      <div class="location-card"><h3>Bali</h3><p>508 Bridle Avenue<br>Newnan, GA<br>30263</p></div>
+      <div class="location-card"><h3>London</h3><p>508 Bridle Avenue<br>Newnan, GA<br>30263</p></div>
+      <div class="location-card"><h3>Moscow</h3><p>508 Bridle Avenue<br>Newnan, GA<br>30263</p></div>
+      <div class="location-card"><h3>Prague</h3><p>508 Bridle Avenue<br>Newnan, GA<br>30263</p></div>
+      <div class="location-card"><h3>Prague</h3><p>508 Bridle Avenue<br>Newnan, GA<br>30263</p></div>
+    </div>
+  </div>
+</section>
+<footer class="footer">
+  <div>
+
+<h3>Контакты</h3>
+<p>+998 90 555 77 88</p>
+<a href="#">support@shop</a>
+</div>
+  <div>
+
+<h3>Меню</h3>
+<a href="#">Главная</a>
+<a style="color: black;">О нас</a>
+<a href="#">Категории</a></div>
+  <div>
+<h3>Категории</h3>
+<a href="#">Мужская одежда</a>
+<a href="#">Женская обувь</a>
+<a href="#">Сумки</a>
+</div>
+
+</footer>
+<style>
+  
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+header {
+  background: #000;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn-header {
+  background: #FBC02D;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cart {
+  width: 26px;
+  height: 26px;
+  filter: invert(1);
+}
+a{
+    color: white;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}
+@media (max-width:768px){
+  a {
+    display: none;
+  }
+  .cart {
+    display: none;
+  }
+}
+   body {
+      font-family: 'Segoe UI', sans-serif;
+      height: 100vh;
+    }
+    .container {
+      display: flex;
+      width: 100%;
+      justify-content: center;
+      border-radius: 20px;
+    }
+    .left {
+      width: 50%;
+      padding: 60px 40px;
+      background-color: #f4f4f4;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .left h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .tes {
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #444;
+    }
+    .des {
+      font-size: 16px;
+      line-height: 1.6;
+      color: #666;
+    }
+    .right {
+      width: 40%;
+      overflow: hidden;
+    }
+    .right img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+.advantages{
+  display: grid;
+  gap: 20px;
+  padding: 20px;
+}
+.advantages {
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+.advantages div {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.download-banner {
+  background: #0A0A20;
+  color: #fff;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 30px;
+  border-radius: 18px;
+  margin: 60px 20px;
+}
+.download-banner img {
+  width: 100%;
+  max-width: 280px;
+}
+.download-text {
+  flex: 1;
+  min-width: 250px;
+  padding-left: 20px;
+}
+.download-text h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+.download-text p {
+  font-size: 15px;
+  opacity: 0.7;
+  margin-bottom: 20px;
+}
+.download-links img {
+  width: 140px;
+  margin-right: 10px;
+}
+.map-section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  background: #fff;
+  padding: 60px 20px;
+  gap: 40px;
+}
+
+.map-box {
+  flex: 1;
+  min-width: 300px;
+  display: flex;
+  justify-content: center;
+}
+
+.map-box img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.map-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.map-text h2 {
+  font-size: 38px;
+  color: #000;
+  margin-bottom: 24px;
+}
+
+.locations {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, 220px);
+  justify-content: start;
+  gap: 20px;
+}
+
+.location-card {
+  background: #fff;
+  padding: 14px 6px;
+}
+
+.location-card h3 {
+  font-size: 18px;
+  color: #000;
+  margin-bottom: 6px;
+}
+
+.location-card p {
+  font-size: 14px;
+  color: #000;
+}
+
+@media (max-width:768px){
+  .locations{
+    justify-content:center;
+    grid-template-columns: repeat(auto-fill, 180px);
+  }
+  .map-text h2{
+    font-size:28px;
+    text-align:center;
+  }
+  .map-text{
+    text-align:center;
+  }
+}
+.footer {
+  background: #fff;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+.footer div h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.footer div p, .footer div a {
+  font-size: 14px;
+  opacity: 0.7;
+  color: #111;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .left, .right {
+    min-width: 100%;
+  }
+  .tes {
+    font-size: 18px;
+  }
+  .des {
+    font-size: 14px;
+  }
+}
+</style>
+</body>
+</html>

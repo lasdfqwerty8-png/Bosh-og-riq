@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/b.css">
+</head>
+<body>
+    <header>
+  <div class="logo">MILANDI</div>
+  <nav>
+    <a href="/a.html">Главная</a>
+    <a href="/2.html">О нас</a>
+    <a href="/b.html">Категории</a>
+    <a href="">Сотрудничество</a>
+  </nav>
+  <div class="header-right">
+    <a class="login" href="#">Войти</a>
+    <a class="btn-header" href="/reg.html">Зарегистрироваться</a>
+    <a href="/c.html"><img class="cart" src="/ic_cart.png" alt="cart"></a>
+  </div>
+</header>
+    <section>
+  <h2 style="text-align:center;font-size:34px;font-weight:800;margin:40px 0;color:#000;">
+    Категории
+  </h2>
+
+  <div class="c">
+    <div class="b">
+    <img src="/image 21 (1).png"><p>Women's wear</p></div>
+    <div class="b">
+    <img src="/image 23 (7).png"><p>Men's wear</p></div>
+    <div class="b">
+    <img src="/image 24 (1).png"><p>Kid’s wear</p></div>
+    <div class="b">
+    <img src="/image 25 (1).png"><p>Shoes</p></div>
+    <div class="b">
+    <img src="/image 21 (2).png"><p>Сумки</p></div>
+    <div class="b">
+    <img src="/image 23 (8).png"><p>Accessories</p></div>
+    <div class="b">
+    <img src="/image 24 (2).png"><p>Underwear</p></div>
+    <div class="b">
+    <img src="/image 25 (2).png"><p>Decorations</p></div>
+    <div class="b">
+    <img src="/image 21 (3).png"><p>Home textiles</p></div>
+    <div class="b">
+    <img src="/image 23 (9).png"><p>Wholesale</p></div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div>
+
+<h3>Контакты</h3>
+<p>+998 90 555 77 88</p>
+<a href="#">support@shop</a>
+</div>
+  <div>
+
+<h3>Меню</h3>
+<a href="#">Главная</a>
+<a style="color: black;">О нас</a>
+<a href="#">Категории</a></div>
+  <div>
+<h3>Категории</h3>
+<a href="#">Мужская одежда</a>
+<a href="#">Женская обувь</a>
+<a href="#">Сумки</a>
+</div>
+
+</footer>
+<style>
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+.c {
+  display: grid;
+  gap: 24px;
+  justify-content: center;
+  padding: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  max-width: 1200px;
+  margin: auto;
+}
+
+.b img {
+  width: 100%;
+  max-width: 220px;
+  aspect-ratio: 1/1;
+  object-fit: contain;
+  background-color: rgb(238, 238, 238);
+  padding: 14px;
+  border-radius: 18px;
+  display: block;
+  margin: auto;
+  transition: 0.2s;
+}
+
+.b img:hover {
+  transform: scale(1.03);
+}
+
+.b p {
+  font-size: 16px;
+  font-weight: 600;
+  color: #000;
+  margin-top: 12px;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .c {
+    grid-template-columns: 1fr 1fr;
+  }
+  .b img {
+    max-width: 160px;
+  }
+  .b p {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .c {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  }
+}
+
+
+header {
+  background: #000;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn-header {
+  background: #FBC02D;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cart {
+  width: 26px;
+  height: 26px;
+  filter: invert(1);
+}
+a{
+    color: white;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}   
+@media (max-width:768px){
+  a {
+    display: none;
+  }
+  .cart {
+    display: none;
+  }
+}
+.footer {
+  background: #fff;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+.footer div h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.footer div p, .footer div a {
+  font-size: 14px;
+  color: #111;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+</style>
+</body>
+</html>

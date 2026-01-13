@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+      <header>
+  <div class="logo">MILANDI</div>
+  <nav>
+    <a href="/a.html">Главная</a>
+    <a href="/2.html">О нас</a>
+    <a href="/b.html">Категории</a>
+    <a href="">Сотрудничество</a>
+  </nav>
+  <div class="header-right">
+    <a class="login" href="#">Войти</a>
+    <a class="btn-header" href="#">Зарегистрироваться</a>
+<a href="/c.html"><img class="cart" src="/ic_cart.png" alt="cart"></a>  
+</div>
+</header>
+    <div style="display:flex;gap:80px;padding:60px 80px;">
+
+  <div>
+    <img src="/Rectangle 160.png"
+         style="width:220px;height:220px;border-radius:20px;object-fit:cover;display:block;">
+    <button style="margin-top:15px;width:220px;padding:12px;border:none;
+    background:#FFC700;border-radius:8px;font-weight:600;cursor:pointer;">
+      Изменить
+    </button>
+  </div>
+
+  <div style="flex:1;display:flex;gap:60px;">
+
+    <div style="width:320px;">
+      <label style="font-weight:600;">Имя и фамилия:</label>
+      <input type="text" value="Александр Сергеевич"
+        style="width:100%;padding:12px;margin:8px 0 18px;
+        border:1px solid #ddd;border-radius:8px;">
+    
+      <label style="font-weight:600;">Номер телефона:</label>
+      <input type="text" value="+998 (93) 552-22-22"
+        style="width:100%;padding:12px;margin:8px 0 18px;
+        border:1px solid #ddd;border-radius:8px;">
+
+      <label style="font-weight:600;">Пароль</label>
+      <div style="position:relative;">
+        <input type="password" value="12345678"
+          style="width:100%;padding:12px;
+          border:1px solid #ddd;border-radius:8px;">
+        <span style="position:absolute;right:12px;top:12px;cursor:pointer;">👁</span>
+      </div>
+      
+    </div>
+
+    <div style="width:340px;">
+      <label style="font-weight:600;">Адрес</label>
+      <input type="text"
+        value="Ташкент, ул. Янги сергели, д-9, кв-30"
+        style="width:100%;padding:12px;margin-top:8px;
+        border:1px solid #ddd;border-radius:8px;">
+        <a href="/x.html"><button style="margin-top:15px;width:220px; height: 50px;padding:12px;border:none;
+    background:#FFC700;border-radius:8px;font-weight:600;cursor:pointer;">
+      следующий
+    </button></a>
+    </div>
+    
+  </div>
+</div>
+<style>
+         * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+header {
+  background: #000;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn-header {
+  background: #FBC02D;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cart {
+  width: 26px;
+  height: 26px;
+  filter: invert(1);
+}
+a{
+    color: white;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}   
+@media (max-width:768px){
+  a {
+    display: none;
+  }
+  .cart {
+    display: none;
+  }
+}
+
+</style>
+</body>
+</html>

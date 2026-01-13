@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body style="margin:0; font-family: Arial, sans-serif; background:#fff;">
+          <header>
+  <div class="logo">MILANDI</div>
+  <nav>
+    <a href="/a.html">Главная</a>
+    <a href="/2.html">О нас</a>
+    <a href="/b.html">Категории</a>
+    <a href="">Сотрудничество</a>
+  </nav>
+  <div class="header-right">
+    <a class="login" href="#">Войти</a>
+    <a class="btn-header" href="#">Зарегистрироваться</a>
+<a href="/c.html"><img class="cart" src="/ic_cart.png" alt="cart"></a>  
+</div>
+</header>
+
+<body>
+
+  <div style=" display:flex; align-items:center; justify-content:space-around; min-height:100vh; box-sizing:border-box; ">
+
+    <div style="position:relative;">
+      <img src="/undraw_Login_re_4vu2 1.png" style="max-width:420px; width:100%;">
+    </div>
+    <div style="max-width:520px;">
+      <div style="width:380px; background:#f9f9f9; padding:26px; border-radius:12px; box-shadow:0 4px 16px rgba(0,0,0,0.08);">
+      <input type="text" placeholder="E-mail" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin:6px 0 16px 0;">
+
+      <input type="password" placeholder="Пароль" style="width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; margin:6px 0 16px 0;">
+
+      <a href="/a.html"><button style="width:100%; padding:14px; background:#f7a600; border:none; font-size:16px; font-weight:700; border-radius:8px; cursor:pointer;">Войти</button></a>
+    </div>
+    </div>
+
+  </div>
+
+<style>
+             * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+header {
+  background: #000;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn-header {
+  background: #FBC02D;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cart {
+  width: 26px;
+  height: 26px;
+  filter: invert(1);
+}
+a{
+    color: white;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}   
+@media (max-width:768px){
+  a {
+    display: none;
+  }
+  .cart {
+    display: none;
+  }
+}
+</style>
+</body>
+</html>

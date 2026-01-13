@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/c.css ">
+</head>
+<body>
+    <header>
+  <div class="logo">MILANDI</div>
+  <nav>
+    <a href="/a.html">Главная</a>
+    <a href="/2.html">О нас</a>
+    <a href="/b.html">Категории</a>
+    <a href="">Сотрудничество</a>
+  </nav>
+  <div class="header-right">
+    <a class="login" href="">Войти</a>
+    <a class="btn-header" href="/reg.html">Зарегистрироваться</a>
+   <a href="/c.html"><img class="cart" src="/ic_cart.png" alt="cart"></a>
+  </div>
+</header>
+
+    <div style="margin-top: 40px;" class="cart-container">
+        <div class="cart-item">
+            <div class="item-image">
+                <img src="/image 23 (2).png" alt="Hoodie">
+            </div>
+            <div class="item-details">
+                <div class="item-header">
+                    <h2>Худи мужская белая с принтом.</h2>
+                    <button class="remove-btn"></button>
+                </div>
+                <p class="description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget tellus purus, id pretium viverra rutrum. Et blandit nunc a pellentesque in cras facilisis sapien, dictum. At vel egestas urna morbi tortor leo ut. In curabitur at pretium vulputate in. Porta bibendum feugiat congue id rhoncus. Vel semper enim, eget.
+                </p>
+                <div class="item-footer">
+                    <span class="price">250.000 Сум</span>
+                    <span class="size">Size: <strong>28</strong></span>
+                    <div class="quantity-controls">
+                        <button>-</button>
+                        <input type="text" value="1" readonly>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-item">
+            <div class="item-image">
+                <img src="/image 23 (3).png" alt="Hoodie">
+            </div>
+            <div class="item-details">
+                <div class="item-header">
+                    <h2>Худи мужская белая с принтом.</h2>
+                    <button class="remove-btn"></button>
+                </div>
+                <p class="description">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Eget tellus purus, id pretium viverra rutrum. Et blandit nunc a pellentesque in cras facilisis sapien, dictum. At vel egestas urna morbi tortor leo ut. In curabitur at pretium vulputate in. Porta bibendum feugiat congue id rhoncus. Vel semper enim, eget.
+                </p>
+                <div class="item-footer">
+                    <span class="price">250.000 Сум</span>
+                    <span class="size">Size: <strong>28</strong></span>
+                    <div class="quantity-controls">
+                        <button>-</button>
+                        <input type="text" value="1" readonly>
+                        <button>+</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-summary">
+            <div class="total-price">
+                Общая цена: <span>500.000 Сум</span>
+            </div>
+            <a href="/zakaz.html"><button class="checkout-btn">ОФОРМИТЬ ЗАКАЗ</button></a>
+        </div>
+    </div>
+
+
+<footer class="footer">
+  <div>
+<h3>Контакты</h3>
+<p>+998 90 555 77 88</p>
+<a href="#">support@shop</a>
+</div>
+  <div>
+<h3>Меню</h3>
+<a href="#">Главная</a>
+<a style="color: black;">О нас</a>
+<a href="#">Категории</a></div>
+  <div>
+<h3>Категории</h3>
+<a href="#">Мужская одежда</a>
+<a href="#">Женская обувь</a>
+<a href="#">Сумки</a>
+</div>
+</footer>
+<style>
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+  text-decoration: none;
+}
+header {
+  background: #000;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.logo {
+  color: #fff;
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.login {
+  color: #fff;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: 500;
+}
+.btn-header {
+  background: #FBC02D;
+  color: #000;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.cart {
+  width: 26px;
+  height: 26px;
+  filter: invert(1);
+}
+a{
+    color: white;
+}
+nav{
+    display: flex;
+    gap: 20px;
+}   
+@media (max-width:768px){
+  a {
+    display: none;
+  }
+  .cart {
+    display: none;
+  }
+}
+.footer {
+  background: #fff;
+  padding: 40px 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  border-top: 1px solid #eee;
+  margin-top: 40px;
+}
+.footer div h3 {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.footer div p, .footer div a {
+  font-size: 14px;
+  color: #111;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.cart-container {
+    margin: 0 auto;
+    width: 100%;
+    max-width: 900px;
+}
+
+.cart-item {
+    background-color: #fff;
+    border-radius: 15px;
+    display: flex;
+    padding: 20px;
+    margin-bottom: 20px;
+    position: relative;
+    box-shadow: 0 10px 10px rgba(0,0,0,0.05);
+}
+
+.item-image img {
+    width: 180px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    background-color: #e0e0e0;
+}
+
+.item-details {
+    flex: 1;
+    padding-left: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.item-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.item-header h2 {
+    font-size: 20px;
+    color: #0d1b3e;
+    font-weight: 700;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #333;
+}
+
+.description {
+    font-size: 13px;
+    color: #666;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.item-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 40px;
+}
+
+.price {
+    font-weight: 600;
+    font-size: 16px;
+    color: #333;
+}
+
+.size {
+    font-size: 16px;
+    color: #333;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    margin-left: auto;
+}
+
+.quantity-controls button {
+    background-color: #ffc107;
+    border: none;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    transition: 0.2s;
+}
+
+.quantity-controls button:first-child {
+    border-radius: 4px 0 0 4px;
+}
+
+.quantity-controls button:last-child {
+    border-radius: 0 4px 4px 0;
+}
+
+.quantity-controls button:hover {
+    background-color: #e5ad06;
+}
+
+.quantity-controls input {
+    width: 60px;
+    height: 35px;
+    text-align: center;
+    border: none;
+    background-color: #f1f1f1;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.cart-summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.total-price span {
+    margin-left: 10px;
+    color: #333;
+}
+
+.checkout-btn {
+    background-color: #ffc107;
+    border: none;
+    padding: 15px 45px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.checkout-btn:hover {
+    background-color: #e5ad06;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    .cart-item {
+        flex-direction: column;
+    }
+    .item-details {
+        padding-left: 0;
+        padding-top: 15px;
+    }
+    .item-footer {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .quantity-controls {
+        margin-left: 0;
+        width: 100%;
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+</style>
+</body>
+</html>
